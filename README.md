@@ -79,3 +79,4 @@ dotnet run
 
 **"Have you dealt with security incidents?"**
 > *"Yes. In my lab I simulated and documented three real-world scenarios: an SSH brute-force attack, an unauthorized admin account creation (caught via Windows Event ID 4720), and lateral movement reconnaissance. For each, I followed a structured response — isolate, analyse, patch, document."*
+# Aegis-Platform-Manager
