@@ -345,8 +345,8 @@ def print_summary():
   {G}✔{RST}  Maintenance compliance checked
 
   {C}Developed by:{RST}
-    {W}Het Patel{RST}  (hetpatel2050) — Security & Baseline Modules
-    {W}Riley Nguyen{RST}             — Monitoring & Maintenance Modules
+    {W}Hatim Materwala{RST}          — Security & Baseline Modules
+    {W}Het Patel{RST}  (hetpatel2050) — Monitoring & Maintenance Modules
 
   {DIM}Aegis Platform Manager | v1.2.0 | March 2026{RST}
 """)

@@ -4,7 +4,7 @@ Aegis Platform Manager is a collaborative portfolio project developed and mainta
 
 ---
 
-## 👤 Het Patel — `hetpatel2050`
+## 👤 Hatim Materwala
 **Role:** Security & Compliance Lead
 
 **Contributions:**
@@ -16,7 +16,7 @@ Aegis Platform Manager is a collaborative portfolio project developed and mainta
 
 ---
 
-## 👤 Riley Nguyen — `riley-nguyen-ops`
+## 👤 Het Patel — `hetpatel2050`
 **Role:** Platform Monitoring & Maintenance Lead
 
 **Contributions:**
@@ -28,4 +28,4 @@ Aegis Platform Manager is a collaborative portfolio project developed and mainta
 
 ---
 
-> **Note:** The `hetpatel2050` GitHub repository represents Het Patel's individual contribution archive. Riley Nguyen's work is merged via Pull Requests from the `riley-nguyen-ops` fork.
+> **Note:** The `hetpatel2050` GitHub repository represents Het Patel's individual contribution archive. Hatim Materwala's work is merged via Pull Requests from the shared fork.

@@ -2,7 +2,7 @@
 
 > A collaborative, multi-platform environment management lab demonstrating real-world Windows Server administration, Linux configuration, .NET application hosting, threat detection, security hardening, and ITIL-aligned change management.
 
-**Contributors:** Het Patel · Riley Nguyen &nbsp;|&nbsp; v1.2.0 &nbsp;|&nbsp; March 2026
+**Contributors:** Hatim Materwala · Het Patel (`hetpatel2050`) &nbsp;|&nbsp; v1.2.0 &nbsp;|&nbsp; March 2026
 
 ---
 
