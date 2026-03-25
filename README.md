@@ -1,33 +1,81 @@
 # Aegis Platform Manager
 
-A multi-platform environment management lab demonstrating enterprise server administration (Windows & Linux), .NET runtime configuration, security baselines, and formalized change management methodologies.
+> A collaborative, multi-platform environment management lab demonstrating real-world Windows Server administration, Linux configuration, .NET application hosting, threat detection, security hardening, and ITIL-aligned change management.
 
-## 🎯 What This Lab Shows
-- **Environment Setup/Admin:** Documenting and automating server builds and checkups.
-- **.NET Environment Familiarity:** Hosting constraints and execution of modern .NET Core applications.
-- **Security Hardening Basics:** Standardizing MFA, patching, and Least Privilege constraints.
-- **Maintenance Checklist Thinking:** Organizing critical recurring tasks (Event logs, DISM, WSUS, backups).
-- **Change Management Mindset:** Treating IT infrastructure as code by enforcing rollbacks and impact analyses via `change-log`.
+**Contributors:** Het Patel · Riley Nguyen &nbsp;|&nbsp; v1.2.0 &nbsp;|&nbsp; March 2026
 
-## 💼 Resume Line Example
-> *"Built and documented a multi-platform environment management lab covering Windows, Linux, .NET runtime setup, security checks, maintenance tasks, and platform support procedures."*
+---
 
-## 📂 Repository Contents
-- `/windows/`: Dotnet installation guides and maintenance checklists for Windows Server.
-- `/linux/`: Crucial admin basics (package managers, UFW, Systemd) for Ubuntu instances.
-- `/security/`: Formal baseline framework for IAM, MFA, and endpoint protection.
-- `/change-log/`: Simulated Change Request (CR) documentation for ITIL adherence.
-- `/src/healthcheck-app/`: A sample C# .NET 8 console application demonstrating memory and egress tests.
-- `/scripts/env-audit.py`: A simulated, automated environment auditor script checking baseline compliance constraints.
+## 📌 What This Lab Demonstrates
+| Skill Area | Evidence in This Repo |
+|---|---|
+| Windows Server Admin | `windows/maintenance-checklist.md` SOPs |
+| Linux Administration | `linux/admin-basics.md` UFW/systemd guide |
+| .NET Runtime & Hosting | `src/healthcheck-app/` C# console app |
+| Security Hardening | `security/baseline-checks.md` & `threat-log.md` |
+| Change Management | `change-log/updates.md` (ITIL-style CR docs) |
+| Network Troubleshooting | `scripts/port-scan.py` tool |
+| Automated Env Auditing | `scripts/env-audit.py` — 7 live system checks |
 
-## 🚀 How to Run the Environment Audit Mock
-Use the included python script to simulate an automated security and systems check across an enterprise node:
+---
+
+## 📂 Repository Layout
+
+```
+Aegis-Platform-Manager/
+├── CONTRIBUTORS.md          ← Team overview and contribution split
+├── README.md
+├── windows/
+│   ├── dotnet-setup.md      ← .NET 8.0 installation & validation guide
+│   └── maintenance-checklist.md
+├── linux/
+│   └── admin-basics.md      ← APT, UFW, systemd, permissions
+├── security/
+│   ├── baseline-checks.md   ← MFA, PoLP, patching framework
+│   └── threat-log.md        ← Simulated SIEM/EDR incident analysis
+├── change-log/
+│   └── updates.md           ← ITIL Change Request records (CR-001–003)
+├── src/healthcheck-app/
+│   ├── Program.cs           ← .NET 8 app: system info + egress check
+│   └── healthcheck-app.csproj
+└── scripts/
+    ├── env-audit.py         ← Full environment audit (7 checks)
+    ├── port-scan.py         ← Standalone multi-host port scanner
+    ├── windows-health-check.ps1
+    └── linux-health-check.sh
+```
+
+---
+
+## 🚀 Quick Start
+
+### Run the Environment Auditor (cross-platform)
 ```bash
 python3 scripts/env-audit.py
 ```
+*Performs 7 real-time checks: System Identity, Disk, RAM, Network Connectivity, Port Scan, Security Baseline, Maintenance Compliance.*
 
-## 🧠 Interview Guide
-**When they ask:** "How do you handle environment upgrades or platform maintenance?"
+### Run the Port Scanner
+```bash
+# Scan localhost ports 1–1024
+python3 scripts/port-scan.py 127.0.0.1 1 1024
 
-**You say:** 
-> *"I treat environments systematically. In my Aegis Platform Manager home lab, I built a structured approach for multi-platform support. Before any upgrade, I establish Security Baselines incorporating MFA and the Principle of Least Privilege. Then, I write standard operating procedures for things like setting up .NET runtimes or patching Linux via APT. Finally, I log everything using a Change Management mindset—documenting the risk, the rollback plan, and the outcome—so the entire team has visibility into the platform's lifecycle."*
+# Scan specific host on a narrow range
+python3 scripts/port-scan.py 192.168.1.10 22 443
+```
+
+### Run the .NET Health Check App (Requires .NET 8 SDK)
+```powershell
+cd src/healthcheck-app
+dotnet run
+```
+
+---
+
+## 🧠 Interview Q&A Prep
+
+**"How do you handle environment upgrades or platform maintenance?"**
+> *"I treat infrastructure systematically. In my Aegis Platform Manager lab, I set up Security Baselines aligned to MFA and Principle of Least Privilege before any build. I wrote SOPs for .NET runtime setup on Windows and APT management on Ubuntu. Every change we made was logged with a risk assessment and rollback plan in a formal Change Log — so the entire team had visibility into the platform lifecycle."*
+
+**"Have you dealt with security incidents?"**
+> *"Yes. In my lab I simulated and documented three real-world scenarios: an SSH brute-force attack, an unauthorized admin account creation (caught via Windows Event ID 4720), and lateral movement reconnaissance. For each, I followed a structured response — isolate, analyse, patch, document."*
